@@ -7,3 +7,7 @@ results
 test_results
 m4_results
 result_long_term_forecast.txt
+venv/
+run_all.log
+nohup.out
+*.nohup

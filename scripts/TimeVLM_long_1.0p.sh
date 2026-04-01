@@ -1,7 +1,7 @@
 export TOKENIZERS_PARALLELISM=false
 model_name=TimeVLM
 vlm_type=clip
-gpu=1
+gpu=0
 image_size=56
 norm_const=0.4
 three_channel_image=True
